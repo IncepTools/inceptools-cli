@@ -42,12 +42,6 @@ What you get for that:
 
 ## Install
 
-### Homebrew — macOS and Linux
-
-```bash
-brew install inceptools/tap/inceptools
-```
-
 ### Install script
 
 ```bash
@@ -80,6 +74,14 @@ sudo dpkg -i inceptools_*.deb
 
 Archives for macOS, Linux and Windows on amd64 and arm64 are attached to every
 [release](https://github.com/IncepTools/inceptools-cli/releases/latest).
+
+### Homebrew
+
+Not yet available. [`Formula/inceptools.rb`](Formula/inceptools.rb) exists in
+this repository but has not been published to
+[IncepTools/homebrew-tap](https://github.com/IncepTools/homebrew-tap), which
+currently carries only `icpt`. Use the install script or `go install` until it
+lands.
 
 ## Quick start
 

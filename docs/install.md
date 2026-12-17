@@ -1,14 +1,5 @@
 # Install
 
-## Homebrew — macOS and Linux
-
-```bash
-brew install inceptools/tap/inceptools
-```
-
-The tap lives at [IncepTools/homebrew-tap](https://github.com/IncepTools/homebrew-tap).
-Upgrade with `brew upgrade inceptools`.
-
 ## Install script
 
 ```bash
@@ -53,6 +44,18 @@ sudo dpkg -i inceptools_*.deb
 Every [release](https://github.com/IncepTools/inceptools-cli/releases/latest)
 attaches archives for macOS, Linux and Windows on both amd64 and arm64.
 Extract, make executable, and put it on your `PATH`.
+
+## Homebrew
+
+Not yet available.
+[`Formula/inceptools.rb`](https://github.com/IncepTools/inceptools-cli/blob/main/Formula/inceptools.rb)
+exists in the repository but has not been published to
+[IncepTools/homebrew-tap](https://github.com/IncepTools/homebrew-tap), which
+currently carries only the `icpt` formula and cask for
+[IncepTools/go](https://github.com/IncepTools/go).
+
+Until it is published, `brew install inceptools/tap/inceptools` will fail with
+"No available formula". Use the install script or `go install`.
 
 ## Verify
 
