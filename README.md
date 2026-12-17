@@ -14,7 +14,7 @@ no runtime dependency beyond the binary itself.
 [![ci](https://github.com/IncepTools/inceptools-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/IncepTools/inceptools-cli/actions/workflows/ci.yml)
 [![latest](https://img.shields.io/github/v/release/IncepTools/inceptools-cli?color=0F141A&label=latest)](https://github.com/IncepTools/inceptools-cli/releases/latest)
 [![license](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
-[![go](https://img.shields.io/badge/go-1.25%2B-00ADD8?logo=go&logoColor=white)](https://go.dev/dl/)
+[![go](https://img.shields.io/badge/go-1.26%2B-00ADD8?logo=go&logoColor=white)](https://go.dev/dl/)
 
 [Documentation](https://inceptools.github.io/inceptools-cli/) · [Install](#install) · [Quick start](#quick-start) · [Configuration](#configuration) · [Commands](#commands) · [Examples](examples/)
 
