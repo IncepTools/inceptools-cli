@@ -266,7 +266,9 @@ Please do not open a public issue for a vulnerability. See [SECURITY.md](SECURIT
 
 ## License
 
-GNU General Public License v3.0 — see [LICENSE](LICENSE).
+GNU General Public License v3.0 — see [LICENSE](LICENSE) for the full text and
+[COPYRIGHT](COPYRIGHT) for the notice.
+
 Copyright © 2025 [IncepTools](https://github.com/IncepTools).
 
 ---
