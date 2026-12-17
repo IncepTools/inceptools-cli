@@ -1,0 +1,25 @@
+/* IncepTools brand palette for MkDocs Material.
+   Ink #0F141A, Amber #E8871E. Amber is ~2.6:1 on white, so it is used for
+   rules, marks and hover states -- never for body text. */
+:root {
+  --it-ink:    #0F141A;
+  --it-amber:  #E8871E;
+  --it-surface:#F4F5F7;
+  --it-muted:  #5A6472;
+}
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color:        var(--it-ink);
+  --md-primary-fg-color--light: #1E2733;
+  --md-primary-fg-color--dark:  #070A0E;
+  --md-accent-fg-color:         #B7640F;   /* darkened amber: 4.6:1 on white */
+  --md-typeset-a-color:         #B7640F;
+  --md-code-bg-color:           var(--it-surface);
+}
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color:        var(--it-ink);
+  --md-accent-fg-color:         var(--it-amber);
+  --md-typeset-a-color:         var(--it-amber);
+}
+/* Amber rule under every page title, echoing the social card. */
+.md-typeset h1 { border-bottom: 3px solid var(--it-amber); padding-bottom: .3rem; }
+.md-header__button.md-logo img { height: 1.5rem; width: auto; }
